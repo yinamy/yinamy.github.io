@@ -10,5 +10,5 @@ PhD student at the University of Edinburgh supervised by [Ian Stark](https://hom
 
 ## Education
 
-- MPhil in Advanced Computer Science, University of Cambridge (2024 - 2025) ([thesis]({{ site.url }}/files/MPhil_project_named.pdf))
+- MPhil in Advanced Computer Science, University of Cambridge (2024 - 2025) ([thesis]({{ site.url }}/files/cn_lemmata_thesis.pdf))
 - BSc (Hons) Cognitive Science, University of Edinburgh (2020 - 2024)
